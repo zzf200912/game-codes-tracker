@@ -6,7 +6,20 @@ companion data set of [azgameguides.com](https://azgameguides.com) — the
 human-readable, always-current pages live there:
 
 - **AION 2 codes (verified daily):** https://azgameguides.com/codes
+- **AION 2 live events & deadlines:** https://azgameguides.com/aion2/
 - **GTA VI launch hub:** https://azgameguides.com/gta6/
+- **中文版（AION 2 当前活动与截止日）:** https://azgameguides.com/zh/aion2/
+
+Current event write-ups, each with the official end dates converted to four
+time zones and the reward tier list:
+
+| Event | Page |
+|---|---|
+| Daevasgiving Twitch Drops (watching ends Dec 9 PST, claiming Dec 23) | https://azgameguides.com/aion2/daevasgiving-twitch-drops/ |
+| Bountiful Feast of Thanks pass (ends Dec 15 PST / 16 CET) | https://azgameguides.com/aion2/bountiful-feast-of-thanks/ |
+| Bountiful Dawn 14-day attendance (same end date) | https://azgameguides.com/aion2/bountiful-dawn/ |
+| Season 2 and the Brawler class (opens Dec 16) | https://azgameguides.com/aion2/season-2/ |
+| Brawler — what NC has confirmed so far | https://azgameguides.com/classes/brawler/ |
 
 ## What is in here
 
